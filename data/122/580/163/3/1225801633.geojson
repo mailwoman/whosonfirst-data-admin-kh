@@ -26,6 +26,12 @@
     "lbl:bbox":"104.81742,11.46904,104.85742,11.50904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903774996446: \"d90abd6a-2a96-4262-8f6a-5e787f3d6e9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823281
+        "gn:id":1823281,
+        "ovtr:id":"d90abd6a-2a96-4262-8f6a-5e787f3d6e9e"
     },
     "wof:country":"KH",
     "wof:geomhash":"d5cd61f5731f9f7a3b184d7b39801e1d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225801633,
-    "wof:lastmodified":1566727629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Trapeang Sala",
     "wof:parent_id":1108564661,
     "wof:placetype":"locality",

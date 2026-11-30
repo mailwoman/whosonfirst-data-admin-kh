@@ -26,6 +26,12 @@
     "lbl:bbox":"105.38874,12.87594,105.42874,12.91594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271048016411: \"8cbfe23c-b794-44b4-93df-d18076fd97d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823108
+        "gn:id":1823108,
+        "ovtr:id":"8cbfe23c-b794-44b4-93df-d18076fd97d1"
     },
     "wof:country":"KH",
     "wof:geomhash":"2bb21362e0f99cd86db50dd59ed15cfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343660991,
-    "wof:lastmodified":1566727261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Tumring",
     "wof:parent_id":421188047,
     "wof:placetype":"locality",

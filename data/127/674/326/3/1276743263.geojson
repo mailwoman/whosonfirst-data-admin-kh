@@ -26,6 +26,12 @@
     "lbl:bbox":"103.82128,12.54846,103.86128,12.58846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366109121667: \"4bda2687-b398-4020-96a3-660766258493\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824822
+        "gn:id":1824822,
+        "ovtr:id":"4bda2687-b398-4020-96a3-660766258493"
     },
     "wof:country":"KH",
     "wof:geomhash":"42a24f60a6b5ec7869f13440ecfb2f51",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276743263,
-    "wof:lastmodified":1566727341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Snam Preah",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.63238,12.47167,103.67238,12.51167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584468739628: \"95173e2f-3c2c-4916-949a-754c60520534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1821906
+        "gn:id":1821906,
+        "ovtr:id":"95173e2f-3c2c-4916-949a-754c60520534"
     },
     "wof:country":"KH",
     "wof:geomhash":"3fa214597d6f73139c69a5e36273faa2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242764625,
-    "wof:lastmodified":1566727563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ta Lou",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

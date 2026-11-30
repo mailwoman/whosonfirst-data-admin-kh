@@ -26,6 +26,12 @@
     "lbl:bbox":"103.70196,12.61521,103.74196,12.65521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463837846150: \"78e1df43-01f7-47a2-bbfd-27efce837e8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829438
+        "gn:id":1829438,
+        "ovtr:id":"78e1df43-01f7-47a2-bbfd-27efce837e8f"
     },
     "wof:country":"KH",
     "wof:geomhash":"f03e8b378a245786ae95e84d53c07be9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260262931,
-    "wof:lastmodified":1566727444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boeng Khnar",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.99851,10.81431,105.03851,10.85431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462700094612: \"87527059-28ce-4baa-af96-36c85125ad35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11477985
+        "gn:id":11477985,
+        "ovtr:id":"87527059-28ce-4baa-af96-36c85125ad35"
     },
     "wof:country":"KH",
     "wof:geomhash":"2519ff22652b276430661c11a4a9f3ac",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276724497,
-    "wof:lastmodified":1566727335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bourei Cholsar",
     "wof:parent_id":1108564619,
     "wof:placetype":"locality",

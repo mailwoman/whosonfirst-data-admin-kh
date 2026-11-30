@@ -26,6 +26,12 @@
     "lbl:bbox":"103.59092,12.48467,103.63092,12.52467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805624547054: \"92a2da00-97a0-42c0-af6a-aceb8e885a56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825395
+        "gn:id":1825395,
+        "ovtr:id":"92a2da00-97a0-42c0-af6a-aceb8e885a56"
     },
     "wof:country":"KH",
     "wof:geomhash":"007f42a261583c05280b16a5fbf26ab0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326507203,
-    "wof:lastmodified":1566727209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Roha Til",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

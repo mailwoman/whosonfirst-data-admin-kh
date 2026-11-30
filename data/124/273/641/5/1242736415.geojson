@@ -26,6 +26,12 @@
     "lbl:bbox":"104.82504,11.45153,104.86504,11.49153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586945358992: \"81e864a5-63ca-48b0-8709-f1a70981a87d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823456
+        "gn:id":1823456,
+        "ovtr:id":"81e864a5-63ca-48b0-8709-f1a70981a87d"
     },
     "wof:country":"KH",
     "wof:geomhash":"fb9c7415632802053ec464ad831bf002",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242736415,
-    "wof:lastmodified":1566727537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Trapeang Chak",
     "wof:parent_id":1108564661,
     "wof:placetype":"locality",

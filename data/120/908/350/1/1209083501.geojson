@@ -26,6 +26,12 @@
     "lbl:bbox":"104.11644,12.50275,104.15644,12.54275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010393727265: \"d40eaab4-4e83-4e76-a458-567d046721c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824825
+        "gn:id":1824825,
+        "ovtr:id":"d40eaab4-4e83-4e76-a458-567d046721c2"
     },
     "wof:country":"KH",
     "wof:geomhash":"e1beba1d3b0f1d090e30d156fee6e3d0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209083501,
-    "wof:lastmodified":1566727384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sna Ansa",
     "wof:parent_id":85632359,
     "wof:placetype":"locality",

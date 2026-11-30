@@ -26,6 +26,12 @@
     "lbl:bbox":"104.81797,11.50897,104.85797,11.54897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223482621911: \"fe3663ed-6a1c-45ef-9e87-33a1f55f95f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1830793
+        "gn:id":1830793,
+        "ovtr:id":"fe3663ed-6a1c-45ef-9e87-33a1f55f95f9"
     },
     "wof:country":"KH",
     "wof:geomhash":"7c9c26973a785a196d38f4a474c3ad81",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310374181,
-    "wof:lastmodified":1566727474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaom Chau",
     "wof:parent_id":1108564793,
     "wof:placetype":"locality",

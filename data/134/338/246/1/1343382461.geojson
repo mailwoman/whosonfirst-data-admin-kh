@@ -26,6 +26,12 @@
     "lbl:bbox":"104.74581,11.52271,104.78581,11.56271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259380381227: \"6c56abb4-a526-4c73-8c05-e6c9cd5ea6a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824792
+        "gn:id":1824792,
+        "ovtr:id":"6c56abb4-a526-4c73-8c05-e6c9cd5ea6a5"
     },
     "wof:country":"KH",
     "wof:geomhash":"107c36b06e16baf9e983d8cee2e2d39b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343382461,
-    "wof:lastmodified":1566727236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Snuol Khpos",
     "wof:parent_id":1108564793,
     "wof:placetype":"locality",

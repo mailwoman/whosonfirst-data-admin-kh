@@ -26,6 +26,12 @@
     "lbl:bbox":"103.74655,13.52244,103.78655,13.56244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302596012897: \"1bfb298f-8146-4ae2-a0f5-e4d0fcb6b588\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827403
+        "gn:id":1827403,
+        "ovtr:id":"1bfb298f-8146-4ae2-a0f5-e4d0fcb6b588"
     },
     "wof:country":"KH",
     "wof:geomhash":"2c0bf3f48351c9d04b94f897793a6990",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293545253,
-    "wof:lastmodified":1566727292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Kouk Kheang",
     "wof:parent_id":421185505,
     "wof:placetype":"locality",

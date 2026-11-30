@@ -26,6 +26,12 @@
     "lbl:bbox":"107.40155,13.74091,107.44155,13.78091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579720632748: \"034736c9-56b7-49fb-9838-5a35cd840e8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825524
+        "gn:id":1825524,
+        "ovtr:id":"034736c9-56b7-49fb-9838-5a35cd840e8d"
     },
     "wof:country":"KH",
     "wof:geomhash":"5cf402c94d56c826f442fe0ed0047cf6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260038177,
-    "wof:lastmodified":1566727445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pak Nhai",
     "wof:parent_id":1108564747,
     "wof:placetype":"locality",

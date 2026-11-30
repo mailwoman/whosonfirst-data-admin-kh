@@ -26,6 +26,12 @@
     "lbl:bbox":"103.77528,12.6475,103.81528,12.6875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737313906875: \"84e89eda-920c-4d7a-9f5e-6cb4eba91c3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829749
+        "gn:id":1829749,
+        "ovtr:id":"84e89eda-920c-4d7a-9f5e-6cb4eba91c3b"
     },
     "wof:country":"KH",
     "wof:geomhash":"82512550b96012f6394dcf1183e4b26c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343835195,
-    "wof:lastmodified":1566727252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doung Chrum",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.98329,13.28385,105.02329,13.32385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230688252632: \"6b8ffad1-18dc-4b33-8734-b50698212153\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826472
+        "gn:id":1826472,
+        "ovtr:id":"6b8ffad1-18dc-4b33-8734-b50698212153"
     },
     "wof:country":"KH",
     "wof:geomhash":"59d84bbeb96c76a23b62604951b11aab",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326516353,
-    "wof:lastmodified":1566727202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phnum Daek",
     "wof:parent_id":1108564801,
     "wof:placetype":"locality",

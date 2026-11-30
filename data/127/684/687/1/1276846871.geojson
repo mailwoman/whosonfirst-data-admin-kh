@@ -26,6 +26,12 @@
     "lbl:bbox":"105.43645,13.88309,105.47645,13.92309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403041498438: \"988ccb89-d063-40d0-a702-42deab049d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828611
+        "gn:id":1828611,
+        "ovtr:id":"988ccb89-d063-40d0-a702-42deab049d48"
     },
     "wof:country":"KH",
     "wof:geomhash":"b0adc0054524923eb4d5807533a69065",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276846871,
-    "wof:lastmodified":1566727367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dang Phlet",
     "wof:parent_id":421187975,
     "wof:placetype":"locality",

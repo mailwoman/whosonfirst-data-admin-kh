@@ -26,6 +26,12 @@
     "lbl:bbox":"103.69255,12.40878,103.73255,12.44878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284904819624: \"f4a52949-9c17-403e-aa1d-562664a0a332\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829533
+        "gn:id":1829533,
+        "ovtr:id":"f4a52949-9c17-403e-aa1d-562664a0a332"
     },
     "wof:country":"KH",
     "wof:geomhash":"bca76d2192887dff6d0e4bfd0e536f3f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293477085,
-    "wof:lastmodified":1566727306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bat Rumduol",
     "wof:parent_id":1108564759,
     "wof:placetype":"locality",

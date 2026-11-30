@@ -26,6 +26,12 @@
     "lbl:bbox":"104.72905,11.44258,104.76905,11.48258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812321098042: \"b533e492-100a-4a80-ad57-a210ceda11cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823209
+        "gn:id":1823209,
+        "ovtr:id":"b533e492-100a-4a80-ad57-a210ceda11cd"
     },
     "wof:country":"KH",
     "wof:geomhash":"0bfce70351068622424bd2c6fce1a8c4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344115375,
-    "wof:lastmodified":1566727270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Trapeang Trab",
     "wof:parent_id":1108564793,
     "wof:placetype":"locality",

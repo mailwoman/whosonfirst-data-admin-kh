@@ -26,6 +26,12 @@
     "lbl:bbox":"104.20903,13.45052,104.24903,13.49052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077313834859: \"bd71949c-7104-4136-b7be-89ccc6df3214\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829416
+        "gn:id":1829416,
+        "ovtr:id":"bd71949c-7104-4136-b7be-89ccc6df3214"
     },
     "wof:country":"KH",
     "wof:geomhash":"489918f90e90b7000ace5cba74daa186",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242832295,
-    "wof:lastmodified":1566727561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boeng Mealea",
     "wof:parent_id":421200831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.75637,11.38503,104.79637,11.42503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222724365541: \"c34b7b44-a574-4c8a-ab41-0db28f47d058\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825612
+        "gn:id":1825612,
+        "ovtr:id":"c34b7b44-a574-4c8a-ab41-0db28f47d058"
     },
     "wof:country":"KH",
     "wof:geomhash":"4349a58a7c99062cb3450af3ec989616",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293784379,
-    "wof:lastmodified":1566727306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prey Totung",
     "wof:parent_id":1108564715,
     "wof:placetype":"locality",

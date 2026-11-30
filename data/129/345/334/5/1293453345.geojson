@@ -26,6 +26,12 @@
     "lbl:bbox":"105.99072,13.68238,106.03072,13.72238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287239331086: \"a46aa3fe-bd3a-4931-a388-e84326b9158f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11514959
+        "gn:id":11514959,
+        "ovtr:id":"a46aa3fe-bd3a-4931-a388-e84326b9158f"
     },
     "wof:country":"KH",
     "wof:geomhash":"1b194a4c78e2de5a4fbbbea62f42285d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293453345,
-    "wof:lastmodified":1566727324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choam Thum",
     "wof:parent_id":1108564869,
     "wof:placetype":"locality",

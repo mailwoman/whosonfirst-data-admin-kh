@@ -26,6 +26,12 @@
     "lbl:bbox":"104.76588,11.63986,104.80588,11.67986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887943066075: \"e59a0597-2c5e-4240-9d6e-7c02b08b17f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823718
+        "gn:id":1823718,
+        "ovtr:id":"e59a0597-2c5e-4240-9d6e-7c02b08b17f1"
     },
     "wof:country":"KH",
     "wof:geomhash":"fac6d89f72ef44f189f7f212066ea521",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259374515,
-    "wof:lastmodified":1566727581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponhea Pon",
     "wof:parent_id":1108564769,
     "wof:placetype":"locality",

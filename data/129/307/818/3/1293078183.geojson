@@ -26,6 +26,12 @@
     "lbl:bbox":"103.71365,12.33054,103.75365,12.37054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895530062284: \"f8de6047-728f-4365-97c8-8fbc2924eeac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826070
+        "gn:id":1826070,
+        "ovtr:id":"f8de6047-728f-4365-97c8-8fbc2924eeac"
     },
     "wof:country":"KH",
     "wof:geomhash":"d0a41704708c72fff20869c0ee3f126f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293078183,
-    "wof:lastmodified":1566727286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Preaek Muoy",
     "wof:parent_id":1108564759,
     "wof:placetype":"locality",

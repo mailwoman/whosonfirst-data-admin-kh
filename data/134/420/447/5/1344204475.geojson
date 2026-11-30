@@ -26,6 +26,12 @@
     "lbl:bbox":"102.74972,13.24005,102.78972,13.28005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303234971386: \"1f4e1207-f86c-4f63-ab3a-9fbde1792e2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1830038,
+        "ovtr:id":"1f4e1207-f86c-4f63-ab3a-9fbde1792e2c",
         "wk:page":"Ampil_Pram_Daeum"
     },
     "wof:country":"KH",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1344204475,
-    "wof:lastmodified":1566727271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampil Pram Daeum",
     "wof:parent_id":1108564615,
     "wof:placetype":"locality",

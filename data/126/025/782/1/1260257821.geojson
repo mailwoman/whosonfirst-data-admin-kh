@@ -26,6 +26,12 @@
     "lbl:bbox":"104.76872,10.82425,104.80872,10.86425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204015670484: \"5c5465f8-b713-4d00-8bc1-41e462b8c7da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826198
+        "gn:id":1826198,
+        "ovtr:id":"5c5465f8-b713-4d00-8bc1-41e462b8c7da"
     },
     "wof:country":"KH",
     "wof:geomhash":"c529aa5d2e4268675c9d8ab5303d8acd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260257821,
-    "wof:lastmodified":1566727436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Prambei Mum",
     "wof:parent_id":1108564881,
     "wof:placetype":"locality",

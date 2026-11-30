@@ -26,6 +26,12 @@
     "lbl:bbox":"104.38059,14.21387,104.42059,14.25387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409257952513: \"6b63ec9b-b8b0-4308-8bbd-d93903e29b09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1831857
+        "gn:id":1831857,
+        "ovtr:id":"6b63ec9b-b8b0-4308-8bbd-d93903e29b09"
     },
     "wof:country":"KH",
     "wof:geomhash":"20fdb992301ec7ccfd372c08ac85383e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310059957,
-    "wof:lastmodified":1566727487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bak Anlung",
     "wof:parent_id":1108564879,
     "wof:placetype":"locality",

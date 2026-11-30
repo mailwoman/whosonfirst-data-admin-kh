@@ -26,6 +26,12 @@
     "lbl:bbox":"104.82334,11.3155,104.86334,11.3555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896043697781: \"6ccc0ea8-c8b2-470c-9cc2-5f008b166986\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1823591
+        "gn:id":1823591,
+        "ovtr:id":"6ccc0ea8-c8b2-470c-9cc2-5f008b166986"
     },
     "wof:country":"KH",
     "wof:geomhash":"101f1481b1f97bd789e7b59f3ed0d2d4",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1327409171,
-    "wof:lastmodified":1566727211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonle Bati",
     "wof:parent_id":1108564613,
     "wof:placetype":"locality",

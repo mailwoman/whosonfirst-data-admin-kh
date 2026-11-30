@@ -26,6 +26,12 @@
     "lbl:bbox":"104.83066,10.54318,104.87066,10.58318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169067349942: \"363ced77-e295-4ea2-8891-4c56012dccfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824984
+        "gn:id":1824984,
+        "ovtr:id":"363ced77-e295-4ea2-8891-4c56012dccfd"
     },
     "wof:country":"KH",
     "wof:geomhash":"b3ff85312f096104d2baf9e61a130d11",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259445485,
-    "wof:lastmodified":1566727605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saom",
     "wof:parent_id":1108564709,
     "wof:placetype":"locality",

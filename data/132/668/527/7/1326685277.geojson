@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9426,13.60274,102.9826,13.64274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005058044868: \"45cddaa2-0c3f-4699-a3eb-e13dc5c4c6d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826389
+        "gn:id":1826389,
+        "ovtr:id":"45cddaa2-0c3f-4699-a3eb-e13dc5c4c6d8"
     },
     "wof:country":"KH",
     "wof:geomhash":"d706b404bcb48580a933b79ce5ca237b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326685277,
-    "wof:lastmodified":1566727208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pongro",
     "wof:parent_id":421170329,
     "wof:placetype":"locality",

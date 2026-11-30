@@ -26,6 +26,12 @@
     "lbl:bbox":"104.07077,12.56145,104.11077,12.60145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872567677981: \"730f92e8-e32a-4597-9e82-1b343f19c320\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828249
+        "gn:id":1828249,
+        "ovtr:id":"730f92e8-e32a-4597-9e82-1b343f19c320"
     },
     "wof:country":"KH",
     "wof:geomhash":"a279500d2f3371cd191d0fdfb859958e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260262979,
-    "wof:lastmodified":1566727444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pou",
     "wof:parent_id":421203239,
     "wof:placetype":"locality",

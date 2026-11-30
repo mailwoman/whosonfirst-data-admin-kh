@@ -26,6 +26,12 @@
     "lbl:bbox":"105.26397,11.89197,105.30397,11.93197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719288525091: \"9860ac5b-c01b-46c2-8b76-02f5232d92b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825933
+        "gn:id":1825933,
+        "ovtr:id":"9860ac5b-c01b-46c2-8b76-02f5232d92b7"
     },
     "wof:country":"KH",
     "wof:geomhash":"3574386d50aed3c050d86b8db1b102ee",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226146019,
-    "wof:lastmodified":1566727633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Preaek Ta Nong",
     "wof:parent_id":1108564701,
     "wof:placetype":"locality",

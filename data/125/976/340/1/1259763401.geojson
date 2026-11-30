@@ -26,6 +26,12 @@
     "lbl:bbox":"103.81026,12.47826,103.85026,12.51826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187739753867: \"7ceec8d1-40ef-4fe2-88ba-396e2bdbeb96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827804
+        "gn:id":1827804,
+        "ovtr:id":"7ceec8d1-40ef-4fe2-88ba-396e2bdbeb96"
     },
     "wof:country":"KH",
     "wof:geomhash":"b9594cdc3b832ef8ed0daf14e65e933c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259763401,
-    "wof:lastmodified":1566727591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kdei Khvav",
     "wof:parent_id":1108564795,
     "wof:placetype":"locality",

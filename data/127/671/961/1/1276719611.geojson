@@ -26,6 +26,12 @@
     "lbl:bbox":"103.66101,13.66532,103.70101,13.70532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890834896972: \"98cd0d98-ab4c-42d7-8492-872d666b0f6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827317
+        "gn:id":1827317,
+        "ovtr:id":"98cd0d98-ab4c-42d7-8492-872d666b0f6c"
     },
     "wof:country":"KH",
     "wof:geomhash":"833d17dc11d8f7a0955c3f21277dc1de",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276719611,
-    "wof:lastmodified":1566727362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouk Thmei",
     "wof:parent_id":1108564583,
     "wof:placetype":"locality",

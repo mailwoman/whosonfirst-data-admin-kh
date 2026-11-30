@@ -26,6 +26,12 @@
     "lbl:bbox":"106.3575,13.16493,106.3975,13.20493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503316218109: \"1d179369-5c8a-46cb-9102-2501a90d03c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11514903
+        "gn:id":11514903,
+        "ovtr:id":"1d179369-5c8a-46cb-9102-2501a90d03c6"
     },
     "wof:country":"KH",
     "wof:geomhash":"e9a99310b9b07eec600ee6d93bfd5a53",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226126973,
-    "wof:lastmodified":1566727639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sre Pang",
     "wof:parent_id":421188051,
     "wof:placetype":"locality",

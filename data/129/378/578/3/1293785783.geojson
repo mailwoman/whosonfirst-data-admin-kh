@@ -26,6 +26,12 @@
     "lbl:bbox":"104.20614,12.24678,104.24614,12.28678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366135191587: \"e3725fb1-aff9-47c3-95ba-862d87fc0268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828637
+        "gn:id":1828637,
+        "ovtr:id":"e3725fb1-aff9-47c3-95ba-862d87fc0268"
     },
     "wof:country":"KH",
     "wof:geomhash":"725f4286ff878294c5ff095d935499c7",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293785783,
-    "wof:lastmodified":1566727307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Damnak Khlong",
     "wof:parent_id":1108564885,
     "wof:placetype":"locality",

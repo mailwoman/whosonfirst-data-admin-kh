@@ -26,6 +26,12 @@
     "lbl:bbox":"102.95386,12.87135,102.99386,12.91135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319412855655: \"aed9ae04-d79e-4a5e-8724-6fcf5b0e55bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11329560
+        "gn:id":11329560,
+        "ovtr:id":"aed9ae04-d79e-4a5e-8724-6fcf5b0e55bc"
     },
     "wof:country":"KH",
     "wof:geomhash":"6cca26a785eb416c81897047980b0797",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277035877,
-    "wof:lastmodified":1566727357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rotanak Mondol",
     "wof:parent_id":1108564799,
     "wof:placetype":"locality",

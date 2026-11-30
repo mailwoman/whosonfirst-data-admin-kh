@@ -26,6 +26,12 @@
     "lbl:bbox":"103.26783,14.14269,103.30783,14.18269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793630864921: \"62b77de6-9cbb-4449-aa6f-8aebbcbd6fd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827378
+        "gn:id":1827378,
+        "ovtr:id":"62b77de6-9cbb-4449-aa6f-8aebbcbd6fd5"
     },
     "wof:country":"KH",
     "wof:geomhash":"76e6308770842dde18e19797e30b17a7",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276715553,
-    "wof:lastmodified":1566727362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouk Mon",
     "wof:parent_id":1108564599,
     "wof:placetype":"locality",

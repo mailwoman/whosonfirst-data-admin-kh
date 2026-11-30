@@ -26,6 +26,12 @@
     "lbl:bbox":"104.6723,11.18292,104.7123,11.22292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053139435087: \"d9071568-9989-4e0e-9e73-ebbdfec65026\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825762
+        "gn:id":1825762,
+        "ovtr:id":"d9071568-9989-4e0e-9e73-ebbdfec65026"
     },
     "wof:country":"KH",
     "wof:geomhash":"083f02172ad68115c53e4c5a3d366eb9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226242993,
-    "wof:lastmodified":1566727638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prey Nhuek",
     "wof:parent_id":1108564825,
     "wof:placetype":"locality",

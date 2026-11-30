@@ -26,6 +26,12 @@
     "lbl:bbox":"103.00746,13.52371,103.04746,13.56371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609179867167: \"646b3d8d-97ea-4eeb-b221-e39d32f294bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825424
+        "gn:id":1825424,
+        "ovtr:id":"646b3d8d-97ea-4eeb-b221-e39d32f294bf"
     },
     "wof:country":"KH",
     "wof:geomhash":"30bf8ecca80c1ba1480666af340480fe",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1343516849,
-    "wof:lastmodified":1566727264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruessei Kraok",
     "wof:parent_id":1108564737,
     "wof:placetype":"locality",

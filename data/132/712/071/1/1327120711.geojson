@@ -26,6 +26,12 @@
     "lbl:bbox":"104.58328,14.01525,104.62328,14.05525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869732932601: \"c804ba3f-1f7b-4c49-9263-5016787b2a95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1831525
+        "gn:id":1831525,
+        "ovtr:id":"c804ba3f-1f7b-4c49-9263-5016787b2a95"
     },
     "wof:country":"KH",
     "wof:geomhash":"8b1ea67940b8e2b76510b24418e57f77",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327120711,
-    "wof:lastmodified":1566727212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choam Srae",
     "wof:parent_id":1108564643,
     "wof:placetype":"locality",

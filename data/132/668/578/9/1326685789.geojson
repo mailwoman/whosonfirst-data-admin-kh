@@ -26,6 +26,12 @@
     "lbl:bbox":"104.1473,13.51832,104.1873,13.55832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831126735534: \"6534a1c2-8a05-41aa-9399-3e8ed5e0440d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829781
+        "gn:id":1829781,
+        "ovtr:id":"6534a1c2-8a05-41aa-9399-3e8ed5e0440d"
     },
     "wof:country":"KH",
     "wof:geomhash":"59c1459a253babc19ba584390342bddd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326685789,
-    "wof:lastmodified":1566727208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anlong Thum",
     "wof:parent_id":421200831,
     "wof:placetype":"locality",

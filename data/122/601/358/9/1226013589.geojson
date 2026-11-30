@@ -26,6 +26,12 @@
     "lbl:bbox":"104.80167,11.48384,104.84167,11.52384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032637677481: \"680d951f-47d6-40bd-a094-d512f6482d15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825834
+        "gn:id":1825834,
+        "ovtr:id":"680d951f-47d6-40bd-a094-d512f6482d15"
     },
     "wof:country":"KH",
     "wof:geomhash":"76d381ded66974c0d4354ac7d296d9dd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226013589,
-    "wof:lastmodified":1566727646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Prey Kambot",
     "wof:parent_id":1108564793,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.89304,12.5037,103.93304,12.5437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655293381190: \"e8b0ef92-1efe-4bfa-8219-8915beb7ad56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538875
+        "gn:id":11538875,
+        "ovtr:id":"e8b0ef92-1efe-4bfa-8219-8915beb7ad56"
     },
     "wof:country":"KH",
     "wof:geomhash":"e62e4e74d9a793c7d4a76d446e8611ca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243541581,
-    "wof:lastmodified":1566727531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Prek Sdei",
     "wof:parent_id":1108564795,
     "wof:placetype":"locality",

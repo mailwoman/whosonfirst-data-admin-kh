@@ -26,6 +26,12 @@
     "lbl:bbox":"104.54838,11.95028,104.58838,11.99028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896322962673: \"5fdc01a0-3b21-4a3a-b356-3d4b58e88a7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1830763
+        "gn:id":1830763,
+        "ovtr:id":"5fdc01a0-3b21-4a3a-b356-3d4b58e88a7d"
     },
     "wof:country":"KH",
     "wof:geomhash":"318e2c4228531410d32ffa62f1939eac",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293401345,
-    "wof:lastmodified":1566727305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khum Krang Lvea",
     "wof:parent_id":890440787,
     "wof:placetype":"locality",

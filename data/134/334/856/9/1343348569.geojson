@@ -26,6 +26,12 @@
     "lbl:bbox":"104.0957,12.55479,104.1357,12.59479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340193776591: \"79103f57-b726-47bc-b9e1-ad0d313837de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826671
+        "gn:id":1826671,
+        "ovtr:id":"79103f57-b726-47bc-b9e1-ad0d313837de"
     },
     "wof:country":"KH",
     "wof:geomhash":"152dc472c4b630bb82b86bd436ee8fc8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343348569,
-    "wof:lastmodified":1566727267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ou Ta Prok",
     "wof:parent_id":421203239,
     "wof:placetype":"locality",

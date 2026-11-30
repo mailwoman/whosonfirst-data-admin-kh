@@ -26,6 +26,12 @@
     "lbl:bbox":"104.81993,11.49594,104.85993,11.53594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345141750826: \"c65d7b6b-c0a1-4d9c-93ec-33cb5b11d9a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825675
+        "gn:id":1825675,
+        "ovtr:id":"c65d7b6b-c0a1-4d9c-93ec-33cb5b11d9a2"
     },
     "wof:country":"KH",
     "wof:geomhash":"f4be39eab6f1556bd17250317eaeb179",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193236845,
-    "wof:lastmodified":1566727422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Prey Sandek",
     "wof:parent_id":1108564793,
     "wof:placetype":"locality",

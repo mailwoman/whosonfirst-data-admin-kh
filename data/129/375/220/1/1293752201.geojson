@@ -26,6 +26,12 @@
     "lbl:bbox":"106.89104,13.98688,106.93104,14.02688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393154664571: \"244d0167-4ff9-4123-abd0-f87a82fe9a26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11531206
+        "gn:id":11531206,
+        "ovtr:id":"244d0167-4ff9-4123-abd0-f87a82fe9a26"
     },
     "wof:country":"KH",
     "wof:geomhash":"951bab08d62a882bc148cdd2fae6dab2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293752201,
-    "wof:lastmodified":1566727329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phaknam",
     "wof:parent_id":421194641,
     "wof:placetype":"locality",

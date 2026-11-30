@@ -26,6 +26,12 @@
     "lbl:bbox":"104.14763,11.78864,104.18763,11.82864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311937569012: \"be95fe77-1e1f-4d75-a5a0-0dfb092e1f73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11598855
+        "gn:id":11598855,
+        "ovtr:id":"be95fe77-1e1f-4d75-a5a0-0dfb092e1f73"
     },
     "wof:country":"KH",
     "wof:geomhash":"de3355f3f21232f258ead07990282031",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260182513,
-    "wof:lastmodified":1566727441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trapeang Chour",
     "wof:parent_id":1108564591,
     "wof:placetype":"locality",

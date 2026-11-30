@@ -26,6 +26,12 @@
     "lbl:bbox":"105.94092,13.33843,105.98092,13.37843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306246035337: \"99e53c20-04cc-4e2e-9068-06487ab3ed98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824623
+        "gn:id":1824623,
+        "ovtr:id":"99e53c20-04cc-4e2e-9068-06487ab3ed98"
     },
     "wof:country":"KH",
     "wof:geomhash":"ad1d7c76149da8feb1c04a20674b3efe",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293755217,
-    "wof:lastmodified":1566727329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Sre Krasang",
     "wof:parent_id":1108564833,
     "wof:placetype":"locality",

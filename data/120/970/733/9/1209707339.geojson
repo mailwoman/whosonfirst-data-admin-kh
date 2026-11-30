@@ -26,6 +26,12 @@
     "lbl:bbox":"105.05539,10.93775,105.09539,10.97775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516951216931: \"7ec6f37e-b646-40c3-b03a-5ff745b9857c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828769
+        "gn:id":1828769,
+        "ovtr:id":"7ec6f37e-b646-40c3-b03a-5ff745b9857c"
     },
     "wof:country":"KH",
     "wof:geomhash":"0b6a070a2f2ff193d6316d62d18f24f4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209707339,
-    "wof:lastmodified":1566727390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrey Thum",
     "wof:parent_id":1108564703,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.88407,10.58314,104.92407,10.62314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585720111668: \"7db1ff12-5f16-4323-abd3-3c925e30805e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826471
+        "gn:id":1826471,
+        "ovtr:id":"7db1ff12-5f16-4323-abd3-3c925e30805e"
     },
     "wof:country":"KH",
     "wof:geomhash":"b4aa2a59d2e76b8fe03d5127514d2e5c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293551915,
-    "wof:lastmodified":1566727295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Phnum Den Khang Cheung",
     "wof:parent_id":1108564709,
     "wof:placetype":"locality",

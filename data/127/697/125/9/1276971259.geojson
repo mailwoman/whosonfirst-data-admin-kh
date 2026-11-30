@@ -26,6 +26,12 @@
     "lbl:bbox":"105.04353,11.66721,105.08353,11.70721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721159645873: \"27d21c13-c71a-4e78-bdce-f94b93802918\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1830718
+        "gn:id":1830718,
+        "ovtr:id":"27d21c13-c71a-4e78-bdce-f94b93802918"
     },
     "wof:country":"KH",
     "wof:geomhash":"1699197c2a4c7e6e709db88e69407602",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276971259,
-    "wof:lastmodified":1566727370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khum Sanlung",
     "wof:parent_id":421188351,
     "wof:placetype":"locality",

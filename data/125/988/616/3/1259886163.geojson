@@ -26,6 +26,12 @@
     "lbl:bbox":"104.19747,11.25856,104.23747,11.29856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794945405055: \"67b627e2-b847-4c21-b193-a7071fac9552\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11450706
+        "gn:id":11450706,
+        "ovtr:id":"67b627e2-b847-4c21-b193-a7071fac9552"
     },
     "wof:country":"KH",
     "wof:geomhash":"bacabf3fc3a72a7f946185da79307317",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259886163,
-    "wof:lastmodified":1566727605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Traeng Trayueng",
     "wof:parent_id":1108564765,
     "wof:placetype":"locality",

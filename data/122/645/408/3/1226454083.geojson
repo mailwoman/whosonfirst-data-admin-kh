@@ -26,6 +26,12 @@
     "lbl:bbox":"104.46553,12.36125,104.50553,12.40125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943119831765: \"bbf22b94-feee-4509-8e34-f3601c0df345\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826436
+        "gn:id":1826436,
+        "ovtr:id":"bbf22b94-feee-4509-8e34-f3601c0df345"
     },
     "wof:country":"KH",
     "wof:geomhash":"913decc0d639925523ca831b03cba987",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226454083,
-    "wof:lastmodified":1566727614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phsar",
     "wof:parent_id":421202235,
     "wof:placetype":"locality",

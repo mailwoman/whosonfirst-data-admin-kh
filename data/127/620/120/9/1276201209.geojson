@@ -26,6 +26,12 @@
     "lbl:bbox":"104.71675,11.22677,104.75675,11.26677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354116963975: \"3df69eb9-4bea-416a-830d-15b238af5ed8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829004
+        "gn:id":1829004,
+        "ovtr:id":"3df69eb9-4bea-416a-830d-15b238af5ed8"
     },
     "wof:country":"KH",
     "wof:geomhash":"c43da916b02546c485e5c9728316539b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276201209,
-    "wof:lastmodified":1566727343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Chheuteal Chrum",
     "wof:parent_id":1108564613,
     "wof:placetype":"locality",

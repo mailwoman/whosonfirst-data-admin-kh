@@ -26,6 +26,12 @@
     "lbl:bbox":"102.96274,13.91063,103.00274,13.95063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646622918355: \"400faa3f-0335-458c-9846-b4cebe8f2202\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824620
+        "gn:id":1824620,
+        "ovtr:id":"400faa3f-0335-458c-9846-b4cebe8f2202"
     },
     "wof:country":"KH",
     "wof:geomhash":"7946a2f168a75d4bcf98bf8deaf8b7dd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327201739,
-    "wof:lastmodified":1566727235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srae L'a",
     "wof:parent_id":421203293,
     "wof:placetype":"locality",

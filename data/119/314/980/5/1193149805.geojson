@@ -26,6 +26,12 @@
     "lbl:bbox":"104.86678,11.95782,104.90678,11.99782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878433409016: \"c69c853a-5e1a-4410-8160-f7590c73fe2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1822967
+        "gn:id":1822967,
+        "ovtr:id":"c69c853a-5e1a-4410-8160-f7590c73fe2e"
     },
     "wof:country":"KH",
     "wof:geomhash":"501a37cda4d15daf607854426bd58a01",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193149805,
-    "wof:lastmodified":1566727424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuol",
     "wof:parent_id":1108564611,
     "wof:placetype":"locality",

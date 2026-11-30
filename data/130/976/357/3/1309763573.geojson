@@ -26,6 +26,12 @@
     "lbl:bbox":"103.10705,13.81221,103.14705,13.85221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964969211385: \"440bf3b1-2ace-4435-91b0-7a2cf79ff51c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826529
+        "gn:id":1826529,
+        "ovtr:id":"440bf3b1-2ace-4435-91b0-7a2cf79ff51c"
     },
     "wof:country":"KH",
     "wof:geomhash":"f976ddec39d7c7f0a8e1efa903048d4d",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309763573,
-    "wof:lastmodified":1566727513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phkoam",
     "wof:parent_id":421181961,
     "wof:placetype":"locality",

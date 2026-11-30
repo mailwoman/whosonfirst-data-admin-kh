@@ -26,6 +26,12 @@
     "lbl:bbox":"103.9299,12.64172,103.9699,12.68172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224180864667: \"e8cdd29d-a761-4987-8791-b0d5b066dc10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826421
+        "gn:id":1826421,
+        "ovtr:id":"e8cdd29d-a761-4987-8791-b0d5b066dc10"
     },
     "wof:country":"KH",
     "wof:geomhash":"150db0435c4921750dee5a1b710bb03c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343742383,
-    "wof:lastmodified":1566727278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srae Sdok",
     "wof:parent_id":1108564687,
     "wof:placetype":"locality",

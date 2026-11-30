@@ -26,6 +26,12 @@
     "lbl:bbox":"104.9119,11.67723,104.9519,11.71723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177955821226: \"6edf60f3-0db0-448b-b368-30952ea7ec16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11475202
+        "gn:id":11475202,
+        "ovtr:id":"6edf60f3-0db0-448b-b368-30952ea7ec16"
     },
     "wof:country":"KH",
     "wof:geomhash":"ece93b4196745a06b5d6210d2b0e59bd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276755775,
-    "wof:lastmodified":1566727336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bak Khaeng",
     "wof:parent_id":1108564649,
     "wof:placetype":"locality",

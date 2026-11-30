@@ -26,6 +26,12 @@
     "lbl:bbox":"105.08853,13.29626,105.12853,13.33626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498928679199: \"ff50c79d-3fcc-4b38-88e1-61d97f46946c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1822058
+        "gn:id":1822058,
+        "ovtr:id":"ff50c79d-3fcc-4b38-88e1-61d97f46946c"
     },
     "wof:country":"KH",
     "wof:geomhash":"51ba893238c4dab5d164ecbb0768583d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242800443,
-    "wof:lastmodified":1566727535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srae Thum",
     "wof:parent_id":1108564801,
     "wof:placetype":"locality",

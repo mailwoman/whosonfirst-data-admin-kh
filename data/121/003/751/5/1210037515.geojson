@@ -26,6 +26,12 @@
     "lbl:bbox":"105.04189,11.59681,105.08189,11.63681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149010750256: \"a40d565a-54f1-4156-b4e5-1b94ace72442\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827647
+        "gn:id":1827647,
+        "ovtr:id":"a40d565a-54f1-4156-b4e5-1b94ace72442"
     },
     "wof:country":"KH",
     "wof:geomhash":"f6d94163d0fcae9a702fe0aa64091e9c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210037515,
-    "wof:lastmodified":1566727418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Khnor Kar",
     "wof:parent_id":1108564725,
     "wof:placetype":"locality",

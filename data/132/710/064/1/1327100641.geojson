@@ -26,6 +26,12 @@
     "lbl:bbox":"105.6915,11.11767,105.7315,11.15767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529434483388: \"7fca84eb-d7fc-45e5-bd53-dea531ee7cf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1830707
+        "gn:id":1830707,
+        "ovtr:id":"7fca84eb-d7fc-45e5-bd53-dea531ee7cf1"
     },
     "wof:country":"KH",
     "wof:geomhash":"01ab498e53f726cf7b2846e9116deef3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327100641,
-    "wof:lastmodified":1566727232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khum Svay Chrum",
     "wof:parent_id":1108564861,
     "wof:placetype":"locality",

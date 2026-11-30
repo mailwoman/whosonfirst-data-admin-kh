@@ -26,6 +26,12 @@
     "lbl:bbox":"105.04464,11.64014,105.08464,11.68014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895135776140: \"25d32861-d2ef-4e1c-9687-0be457786408\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1824417
+        "gn:id":1824417,
+        "ovtr:id":"25d32861-d2ef-4e1c-9687-0be457786408"
     },
     "wof:country":"KH",
     "wof:geomhash":"3630034b635af2ba405661efe72a0da1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326551549,
-    "wof:lastmodified":1566727223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Svay Meas",
     "wof:parent_id":421188351,
     "wof:placetype":"locality",

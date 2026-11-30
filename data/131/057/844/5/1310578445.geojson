@@ -26,6 +26,12 @@
     "lbl:bbox":"103.9164,12.53813,103.9564,12.57813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464920491699: \"fe0f64b2-3784-4936-9fcd-b524b3c02172\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826713
+        "gn:id":1826713,
+        "ovtr:id":"fe0f64b2-3784-4936-9fcd-b524b3c02172"
     },
     "wof:country":"KH",
     "wof:geomhash":"0673e8db02de265b022970c7dfd2da21",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310578445,
-    "wof:lastmodified":1566727486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum O Prakang Kandal",
     "wof:parent_id":1108564687,
     "wof:placetype":"locality",

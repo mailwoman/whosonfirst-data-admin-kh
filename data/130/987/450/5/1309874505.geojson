@@ -26,6 +26,12 @@
     "lbl:bbox":"104.85825,11.454,104.89825,11.494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408807472873: \"0dfda99d-515a-42a1-bcc4-d79780b30cee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829840
+        "gn:id":1829840,
+        "ovtr:id":"0dfda99d-515a-42a1-bcc4-d79780b30cee"
     },
     "wof:country":"KH",
     "wof:geomhash":"972f8ac1799c34febe82091c84600758",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309874505,
-    "wof:lastmodified":1566727517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Anlong Kong",
     "wof:parent_id":1108564661,
     "wof:placetype":"locality",

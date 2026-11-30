@@ -26,6 +26,12 @@
     "lbl:bbox":"105.74123,11.82926,105.78123,11.86926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223382777016: \"859d1517-1fa2-4951-adce-5953f05b6c38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826134
+        "gn:id":1826134,
+        "ovtr:id":"859d1517-1fa2-4951-adce-5953f05b6c38"
     },
     "wof:country":"KH",
     "wof:geomhash":"96c7c83b8aba90eef77e7dc8463a5659",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293036835,
-    "wof:lastmodified":1566727310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Pratheat",
     "wof:parent_id":421183891,
     "wof:placetype":"locality",

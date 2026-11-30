@@ -26,6 +26,12 @@
     "lbl:bbox":"106.00111,13.69414,106.04111,13.73414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877013628445: \"deb4e396-3e5e-4562-a852-a69b4009022c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827993
+        "gn:id":1827993,
+        "ovtr:id":"deb4e396-3e5e-4562-a852-a69b4009022c"
     },
     "wof:country":"KH",
     "wof:geomhash":"58ab3a0476e2b5dbdfcb80e7e72dce91",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310276379,
-    "wof:lastmodified":1566727477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Kaoh Ky",
     "wof:parent_id":1108564869,
     "wof:placetype":"locality",

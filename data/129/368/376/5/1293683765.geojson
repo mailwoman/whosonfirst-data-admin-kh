@@ -26,6 +26,12 @@
     "lbl:bbox":"105.09431,10.90416,105.13431,10.94416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040812159602: \"e77cc536-14d1-4f36-a658-6b8f948dfb4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11477984
+        "gn:id":11477984,
+        "ovtr:id":"e77cc536-14d1-4f36-a658-6b8f948dfb4b"
     },
     "wof:country":"KH",
     "wof:geomhash":"260d77d653214aee89608e33991e7d51",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293683765,
-    "wof:lastmodified":1566727310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pak Nam",
     "wof:parent_id":1108564703,
     "wof:placetype":"locality",

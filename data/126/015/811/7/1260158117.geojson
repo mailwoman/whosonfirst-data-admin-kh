@@ -26,6 +26,12 @@
     "lbl:bbox":"103.80421,12.67021,103.84421,12.71021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460260300668: \"b14566e5-03fd-4e1a-85e7-def56a8bfc83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538899
+        "gn:id":11538899,
+        "ovtr:id":"b14566e5-03fd-4e1a-85e7-def56a8bfc83"
     },
     "wof:country":"KH",
     "wof:geomhash":"1df59b4b8f41614fd23c18ab27d93f71",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260158117,
-    "wof:lastmodified":1566727433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bat Trach",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

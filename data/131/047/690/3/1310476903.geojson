@@ -26,6 +26,12 @@
     "lbl:bbox":"104.73102,10.86884,104.77102,10.90884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155493002925: \"b1a2847c-f00b-47dd-810b-7cf8eb9c4c3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826401
+        "gn:id":1826401,
+        "ovtr:id":"b1a2847c-f00b-47dd-810b-7cf8eb9c4c3d"
     },
     "wof:country":"KH",
     "wof:geomhash":"cf329b4738a47ff7035a84d8d800a850",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310476903,
-    "wof:lastmodified":1566727465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Pongro",
     "wof:parent_id":1108564881,
     "wof:placetype":"locality",

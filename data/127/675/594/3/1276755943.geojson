@@ -26,6 +26,12 @@
     "lbl:bbox":"104.70783,11.49184,104.74783,11.53184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857757233992: \"386c7b54-bfc9-41d6-980e-0d24baf4b720\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11475439
+        "gn:id":11475439,
+        "ovtr:id":"386c7b54-bfc9-41d6-980e-0d24baf4b720"
     },
     "wof:country":"KH",
     "wof:geomhash":"3422aec0bd504def751e23828694ef24",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276755943,
-    "wof:lastmodified":1566727335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trapeang Veaeng",
     "wof:parent_id":1108564577,
     "wof:placetype":"locality",

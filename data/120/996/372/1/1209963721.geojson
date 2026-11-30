@@ -26,6 +26,12 @@
     "lbl:bbox":"103.14216,12.97315,103.18216,13.01315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598123657916: \"6c6121ba-d622-46f7-a865-413b86edc894\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1829510
+        "gn:id":1829510,
+        "ovtr:id":"6c6121ba-d622-46f7-a865-413b86edc894"
     },
     "wof:country":"KH",
     "wof:geomhash":"82f51e64629701d2c480e8f0ef7ddac6",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209963721,
-    "wof:lastmodified":1566727381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bay Damram",
     "wof:parent_id":1108564597,
     "wof:placetype":"locality",

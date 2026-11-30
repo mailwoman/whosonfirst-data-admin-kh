@@ -26,6 +26,12 @@
     "lbl:bbox":"105.52428,12.12488,105.56428,12.16488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749338742016: \"f4d6cecd-5971-4710-94ee-12cae80a1892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11507559
+        "gn:id":11507559,
+        "ovtr:id":"f4d6cecd-5971-4710-94ee-12cae80a1892"
     },
     "wof:country":"KH",
     "wof:geomhash":"a2eb135890343861bdd8999940f9f950",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344093583,
-    "wof:lastmodified":1566727250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaoh Pir",
     "wof:parent_id":1108564719,
     "wof:placetype":"locality",

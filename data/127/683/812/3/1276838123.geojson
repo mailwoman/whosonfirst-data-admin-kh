@@ -26,6 +26,12 @@
     "lbl:bbox":"103.71065,13.517,103.75065,13.557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775994739153: \"55393119-877f-40fe-901b-550578213a80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1827779
+        "gn:id":1827779,
+        "ovtr:id":"55393119-877f-40fe-901b-550578213a80"
     },
     "wof:country":"KH",
     "wof:geomhash":"20d95a715a22bd5ebab895e052e39949",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276838123,
-    "wof:lastmodified":1566727367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Kaek Tum",
     "wof:parent_id":421185505,
     "wof:placetype":"locality",

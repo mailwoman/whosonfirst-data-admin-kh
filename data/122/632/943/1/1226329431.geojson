@@ -26,6 +26,12 @@
     "lbl:bbox":"103.7351,12.36963,103.7751,12.40963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603388899309: \"f4dfe2f9-134f-43af-9cc4-e428d79b10c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825106
+        "gn:id":1825106,
+        "ovtr:id":"f4dfe2f9-134f-43af-9cc4-e428d79b10c0"
     },
     "wof:country":"KH",
     "wof:geomhash":"124291fba5c65743ba790ed6945801c3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226329431,
-    "wof:lastmodified":1566727625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samraong Muoy",
     "wof:parent_id":1108564759,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"105.15629,12.12622,105.19629,12.16622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543593684664: \"72e096fc-2276-4fa5-9b33-37ca7e33f109\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826818
+        "gn:id":1826818,
+        "ovtr:id":"72e096fc-2276-4fa5-9b33-37ca7e33f109"
     },
     "wof:country":"KH",
     "wof:geomhash":"dc6eab984ce3882d2d6bb50ebc4166e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276451651,
-    "wof:lastmodified":1566727339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi 'Neakta Snoeng",
     "wof:parent_id":1108564783,
     "wof:placetype":"locality",

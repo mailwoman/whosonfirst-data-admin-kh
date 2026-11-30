@@ -26,6 +26,12 @@
     "lbl:bbox":"103.80734,12.66269,103.84734,12.70269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836469633841: \"c58fe2cf-1f1d-4fdb-835b-3f0e9dbcb410\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -118,7 +124,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826784
+        "gn:id":1826784,
+        "ovtr:id":"c58fe2cf-1f1d-4fdb-835b-3f0e9dbcb410"
     },
     "wof:country":"KH",
     "wof:geomhash":"5c9de8b1f166f365b67e3daa7384c8db",
@@ -132,7 +139,7 @@
         }
     ],
     "wof:id":1276203359,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ou",
     "wof:parent_id":1108564595,
     "wof:placetype":"locality",

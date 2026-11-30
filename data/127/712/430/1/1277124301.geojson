@@ -26,6 +26,12 @@
     "lbl:bbox":"103.62936,14.32022,103.66936,14.36022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499355278106: \"3be51421-544f-4d8f-83c9-4331d463bcca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826551
+        "gn:id":1826551,
+        "ovtr:id":"3be51421-544f-4d8f-83c9-4331d463bcca"
     },
     "wof:country":"KH",
     "wof:geomhash":"748a4afe8c58d06768a2be31d57a3671",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277124301,
-    "wof:lastmodified":1566727355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phum Phaang",
     "wof:parent_id":1108564823,
     "wof:placetype":"locality",

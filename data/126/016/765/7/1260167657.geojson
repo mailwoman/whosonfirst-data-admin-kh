@@ -26,6 +26,12 @@
     "lbl:bbox":"105.7617,14.06198,105.8017,14.10198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984182884232: \"ff23ad9b-c975-4702-8ea7-973e140347bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828205
+        "gn:id":1828205,
+        "ovtr:id":"ff23ad9b-c975-4702-8ea7-973e140347bf"
     },
     "wof:country":"KH",
     "wof:geomhash":"06e36cab800d1eb287843043c3915fc4",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260167657,
-    "wof:lastmodified":1566727442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sralau Muoy",
     "wof:parent_id":421187975,
     "wof:placetype":"locality",

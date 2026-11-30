@@ -26,6 +26,12 @@
     "lbl:bbox":"104.50459,11.5486,104.54459,11.5886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082228857406: \"89c2fd95-3209-4507-94a2-7e601c50d78b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1830039
+        "gn:id":1830039,
+        "ovtr:id":"89c2fd95-3209-4507-94a2-7e601c50d78b"
     },
     "wof:country":"KH",
     "wof:geomhash":"81cc4a17bcb7177c37e8bf7c166288de",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259583589,
-    "wof:lastmodified":1566727598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampil Ph'aem",
     "wof:parent_id":421177965,
     "wof:placetype":"locality",

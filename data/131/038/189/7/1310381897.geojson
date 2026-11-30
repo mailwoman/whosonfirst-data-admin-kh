@@ -26,6 +26,12 @@
     "lbl:bbox":"105.25604,13.78958,105.29604,13.82958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075044017527: \"6c5b768c-61bc-4196-a766-8379b7ed22f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826877
+        "gn:id":1826877,
+        "ovtr:id":"6c5b768c-61bc-4196-a766-8379b7ed22f4"
     },
     "wof:country":"KH",
     "wof:geomhash":"11a977c77c891b8a038393232fbea402",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310381897,
-    "wof:lastmodified":1566727467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mlu Prey Muoy",
     "wof:parent_id":421187975,
     "wof:placetype":"locality",

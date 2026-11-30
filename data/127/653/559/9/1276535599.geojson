@@ -26,6 +26,12 @@
     "lbl:bbox":"103.98613,12.7645,104.02613,12.8045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413172433559: \"d95946bc-7798-4d0a-a6cf-e66c9b7f0eaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1822549
+        "gn:id":1822549,
+        "ovtr:id":"d95946bc-7798-4d0a-a6cf-e66c9b7f0eaf"
     },
     "wof:country":"KH",
     "wof:geomhash":"479a98723314d5f56eaae39561797fa8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276535599,
-    "wof:lastmodified":1566727374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reang Til",
     "wof:parent_id":1108564687,
     "wof:placetype":"locality",

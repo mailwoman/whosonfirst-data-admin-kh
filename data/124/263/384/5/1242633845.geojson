@@ -26,6 +26,12 @@
     "lbl:bbox":"104.81693,11.57152,104.85693,11.61152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854003719713: \"8a242471-097f-44ff-b705-1e9173f7d6bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825765
+        "gn:id":1825765,
+        "ovtr:id":"8a242471-097f-44ff-b705-1e9173f7d6bf"
     },
     "wof:country":"KH",
     "wof:geomhash":"bae08f872bb7f7cb3c6513e10a3abf95",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242633845,
-    "wof:lastmodified":1566727568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phumi Prey Mul",
     "wof:parent_id":1108564813,
     "wof:placetype":"locality",

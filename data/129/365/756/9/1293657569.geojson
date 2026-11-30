@@ -26,6 +26,12 @@
     "lbl:bbox":"103.84874,13.55996,103.88874,13.59996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209798577101: \"4ecab6ca-26e9-4ddb-8ce7-e58eee4d9e2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1826616
+        "gn:id":1826616,
+        "ovtr:id":"4ecab6ca-26e9-4ddb-8ce7-e58eee4d9e2a"
     },
     "wof:country":"KH",
     "wof:geomhash":"895ea746cb92ecb3134e4780a0955f6f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293657569,
-    "wof:lastmodified":1566727290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peak Snaeng Chas",
     "wof:parent_id":1108564585,
     "wof:placetype":"locality",

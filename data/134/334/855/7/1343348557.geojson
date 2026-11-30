@@ -26,6 +26,12 @@
     "lbl:bbox":"104.02643,12.60689,104.06643,12.64689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716825415792: \"5e07f0bf-c3a4-4377-8f52-0aca31797a5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1828067
+        "gn:id":1828067,
+        "ovtr:id":"5e07f0bf-c3a4-4377-8f52-0aca31797a5f"
     },
     "wof:country":"KH",
     "wof:geomhash":"1d5fdf84c39d0a50acac88614080fd52",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343348557,
-    "wof:lastmodified":1566727267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanhchor",
     "wof:parent_id":1108564687,
     "wof:placetype":"locality",

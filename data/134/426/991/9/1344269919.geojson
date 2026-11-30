@@ -26,6 +26,12 @@
     "lbl:bbox":"105.03313,12.1509,105.07313,12.1909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620075600424: \"fc3798af-23c8-4e09-9d9a-d1f3e141ea4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1825569
+        "gn:id":1825569,
+        "ovtr:id":"fc3798af-23c8-4e09-9d9a-d1f3e141ea4a"
     },
     "wof:country":"KH",
     "wof:geomhash":"0c42a0b9e7a478874e0780b77cbe585e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344269919,
-    "wof:lastmodified":1566727268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pring Chrum",
     "wof:parent_id":421195831,
     "wof:placetype":"locality",
